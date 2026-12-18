@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_freq_plot",
+  "source_file": "p105d02.sas",
+  "source_blob_sha": "3512f87acddf70a03accd5607ce73982c11f1578",
+  "source_commit": "17569a404df383660090187b8e4141b6c19c4f30",
+  "notes": "First PROC FREQ step (freqplot, NLEVELS) taken unmodified; the pg1 step is not included"
+}

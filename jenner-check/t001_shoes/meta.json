@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_shoes",
+  "source_file": "shoesprogram.sas",
+  "source_blob_sha": "cc5b8de3e580fabc774fa652747c80c7bf0fc997",
+  "source_commit": "17569a404df383660090187b8e4141b6c19c4f30",
+  "notes": "DATA step NetSales + PROC MEANS by region; sashelp.shoes stood in by 16 inline rows (set statement points at work.shoes_in)"
+}

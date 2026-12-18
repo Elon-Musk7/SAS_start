@@ -1,0 +1,18 @@
+                                                   The Jenner System               20:17 Friday, December 18, 2026     1
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Cholesterol status            3
+
+
+                                                   Cholesterol status
+
+                                          Chol_Status    Frequency     Percent
+                                          ------------------------------------
+                                          Desirable            24       48.00
+                                          High                 17       34.00
+                                          Borderline            9       18.00

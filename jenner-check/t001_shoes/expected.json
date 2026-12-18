@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T20:18:14.862700Z",
+  "_captured_run_id": "r_a146739473d344b3bff5a0a608b5423d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: The data set WORK.SHOES_IN has 16 observations and 4 variables.",
+    "NOTE: DATA statement used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

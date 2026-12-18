@@ -1,0 +1,26 @@
+                                                   The Jenner System               20:18 Friday, December 18, 2026     1
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : NetSales
+
+                                                           N
+                            Region                       Obs            Mean             Sum
+                            ----------------------------------------------------------------
+                            Africa                         2        46975.00        93950.00
+
+                            Asia                           2        19875.50        39751.00
+
+                            Canada                         2        29793.00        59586.00
+
+                            Eastern Europe                 2        13831.50        27663.00
+
+                            Middle East                    2        37197.50        74395.00
+
+                            Pacific                        2        21680.00        43360.00
+
+                            United States                  2        45500.00        91000.00
+
+                            Western Europe                 2        32050.00        64100.00
+                            ----------------------------------------------------------------
+
