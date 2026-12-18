@@ -1,0 +1,15 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          proc means data=sashelp.heart mean median std maxdec=1;
+5          	var Height Weight Cholesterol;
+6          	class Chol_Status BP_Status;
+7          	ways 1;
+8          run;
+NOTE: There were 50 observations read from the data set SASHELP.HEART.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

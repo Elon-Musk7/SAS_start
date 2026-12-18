@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T20:18:14.873494Z",
+  "_captured_run_id": "r_40b1d713e4c44f60b653122fd0f70b7d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: ODS Graphics is ON (format=SVG).",
+    "NOTE: There were 50 observations read from the data set SASHELP.HEART."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

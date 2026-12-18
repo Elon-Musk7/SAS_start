@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_freq_crosstab",
+  "source_file": "p105d03.sas",
+  "source_blob_sha": "4e43bf17421a50304330225f1cd5fdd50f1e2224",
+  "source_commit": "17569a404df383660090187b8e4141b6c19c4f30",
+  "notes": "First PROC FREQ step (BP_Status*Chol_Status on sashelp.heart) taken unmodified"
+}

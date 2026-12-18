@@ -1,0 +1,33 @@
+                                                   The Jenner System               20:17 Friday, December 18, 2026     1
+
+                                                  The MEANS Procedure
+
+                               N
+    Blood pressure status    Obs    Variable       Label                        Mean          Median         Std Dev
+    ----------------------------------------------------------------------------------------------------------------
+    High                      20    Height         Height (inches)              66.5            67.5             2.8
+                                    Weight         Weight (pounds)             186.3           192.5            19.0
+                                    Cholesterol    Serum cholesterol           274.4           277.5            22.7
+
+    Normal                    30    Height         Height (inches)              68.1            70.0             4.2
+                                    Weight         Weight (pounds)             164.6           175.5            24.4
+                                    Cholesterol    Serum cholesterol           212.7           211.0            17.6
+    ----------------------------------------------------------------------------------------------------------------
+
+
+                             N
+     Cholesterol status    Obs    Variable       Label                        Mean          Median         Std Dev
+     -------------------------------------------------------------------------------------------------------------
+     Borderline              9    Height         Height (inches)              65.9            66.0             4.1
+                                  Weight         Weight (pounds)             167.0           170.0            12.2
+                                  Cholesterol    Serum cholesterol           238.0           240.0             9.4
+
+     Desirable              24    Height         Height (inches)              68.4            70.3             4.2
+                                  Weight         Weight (pounds)             163.6           176.5            26.4
+                                  Cholesterol    Serum cholesterol           206.2           208.0            11.7
+
+     High                   17    Height         Height (inches)              67.0            68.0             2.6
+                                  Weight         Weight (pounds)             190.2           196.0            17.9
+                                  Cholesterol    Serum cholesterol           281.1           282.0            17.5
+     -------------------------------------------------------------------------------------------------------------
+

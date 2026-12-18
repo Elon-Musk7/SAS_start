@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_means_ways",
+  "source_file": "p105d04.sas",
+  "source_blob_sha": "66f47c7b42a3856d70c8bea4ac761edfd9c7ba07",
+  "source_commit": "17569a404df383660090187b8e4141b6c19c4f30",
+  "notes": "First PROC MEANS step (sashelp.heart, WAYS 1) taken unmodified; the pg1.storm_final step is not included"
+}
